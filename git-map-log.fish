@@ -19,7 +19,7 @@ function git-map-log
 
     for commit in (git log --oneline)
         echo "$commit:"
-        git checkout (echo $commit | cut -d ' ' -f 1) > /dev/null 2>&1
+        git checkout (echo $commit | cut -d ' ' -f 1) > /dev/null 2>&1
         eval "$argv"
     end
 

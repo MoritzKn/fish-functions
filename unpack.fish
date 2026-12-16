@@ -1,4 +1,4 @@
-function unpack
+function unpack --description 'Just unpackage the archive, don't bother me how'
     switch $argv[1]
     case '*.tgz' '*.tbz' '*.tar' '*.tar.*'
         tar -xf $argv
